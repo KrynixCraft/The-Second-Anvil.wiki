@@ -6,3 +6,12 @@ The New Anvil Craft:
 Shapeless
 
 For a Anvil
+
+Das Neue Amboss-Handwerk:
+
+* 4 Eisenbarren
+* 1 Eisenblock
+
+Formlos
+
+Für einen Amboss

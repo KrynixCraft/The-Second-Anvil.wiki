@@ -1,17 +1,16 @@
-The New Anvil Craft:
+The New Anvil Crafting Recipe:
 
 * 4 Iron Ingot
 * 1 Iron Block
 
 Shapeless
 
-For a Anvil
-
-Das Neue Amboss-Handwerk:
+Rest: Amboss
+Das Neue Amboss-Rezept:
 
 * 4 Eisenbarren
 * 1 Eisenblock
 
 Formlos
 
-Für einen Amboss
+Ergebnis: Amboss
